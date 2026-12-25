@@ -324,6 +324,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [social-vision](./plugins/social-vision)
 - [x-skills](https://github.com/sergebulaev/x-skills)
 - [yaohe](./plugins/yaohe)
+- [zhitong-agent-plugins](https://github.com/HUHANWEN09/zhitong-agent-plugins) — Official Claude Code & AI Agent plugin for ZHITONG Content Distributor: schedule and publish videos, images, and posts across 15 social media platforms via official APIs and remote MCP ().
 
 ### Project & Product Management
 - [bleu](https://github.com/Nirvaan05/Bleu-plugin)
